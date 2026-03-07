@@ -16,17 +16,31 @@
                 HorizontalOptions="Fill" />
 
             <Button
-                x:Name="ClearButton"
-                Text="Limpar" 
-                SemanticProperties.Hint="CLEAR THE TEXT AREA"
-                Clicked="ClearButton_Clicked"
+                x:Name="DeleteButton"
+                Text="DELET THE LAST ARCHIVE" 
+                SemanticProperties.Hint="DELET THE LAST ARCHIVE"
+                Clicked="DeleteButton_Clicked"
                 HorizontalOptions="Fill" />
 
+			<Button
+                x:Name="ReadButton"
+				Text="READ THE LAST ARCHIVE"
+				SemanticProperties.Hint="READ THE LAST ARCHIVE"
+			    Clicked="ReadButton_Clicked"
+				HorizontalOptions="Fill" />
+
+            <Button
+                x:Name="ConcatenateButton"
+                Text="CONCATENATE FILES"
+                SemanticProperties.Hint="CONCATENATE THE LASTS FILES"
+                Clicked="ConcatenateButton_Clicked"
+                HorizontalOptions="Center" />
+            
             <Editor x:Name="Arquivoeditor"
                     Placeholder="Write your archive."
                     HeightRequest="700" />
 
-
+    
         </VerticalStackLayout>
     </ScrollView>
 
